@@ -1,9 +1,8 @@
 # Computer Vision for AI | ITAI 1378
 
-**Nichelle Graf**  
-Bachelor of Applied Technology — Applied AI & Robotics  
-Houston City College | Fall 2026  
-**Course Status:** In Progress
+#### Bachelor of Applied Technology — Applied AI & Robotics  
+#### Houston City College | Fall 2026  
+#### Professor Patricia McManus
 
 ---
 
@@ -55,6 +54,19 @@ professional portfolio.
 - Matplotlib
 
 ---
+## Midterm & Final Projects
+
+### Computer Vision Application Development
+
+### PolyCycle♻️SEE — Polyester's Hidden Identity 
+
+https://github.com/Nichelleg/PolyCycleSEE
+
+#### **Midterm:** The Blueprint
+
+#### **Final:** The Build and Proof of Concept
+
+---
 
 ## Coursework & Labs
 
@@ -66,16 +78,13 @@ professional portfolio.
 | L04 | [Chihuahua vs. Muffin Classification](Labs/L04_NichelleGraf_ITAI_1378.pdf) | Image classification and model evaluation |
 | L05 | [Chihuahua vs. Muffin with CNN](Labs/L05_NichelleGraf_ITAI_1378%20(1).pdf) | Convolutional neural networks and image classification |
 | L06 | [Object Detection & Segmentation](Labs/Lab_06_Detection_and_Segmentation_2026%20(1)%20(3).ipynb) | YOLO11, SAM 2, bounding boxes, segmentation masks, confidence thresholds |
-
-*Additional labs and documentation will be added as the semester progresses.*
+| L08 | Vision Transformers and VLMs: Talking to Your Images | Vision Transformers (ViTs) and Visual Language Models (VLMs)
 
 ---
 
 ## Featured Applied Projects
 
 ### Real Estate Listing Photo Enhancement
-
-**Status:** Coursework completed; portfolio documentation in progress.
 
 Explored traditional image processing techniques to improve real estate
 listing photographs.
@@ -90,14 +99,9 @@ Techniques included:
 This project demonstrates how image processing techniques can improve
 visual presentation while preserving realistic property details.
 
-A project summary and supporting materials will be added to the
-Projects folder.
-
 ---
 
 ### Short-Term Rental Quality Assurance — Project Concept
-
-**Status:** Exploratory proposal
 
 Proposed a computer vision system to assist with quality assurance
 inspections of short-term rental properties.
