@@ -39,6 +39,7 @@ professional portfolio.
 - Histogram analysis and CLAHE
 - Feature extraction (HOG)
 - Object detection and segmentation
+- Vision Transformers and vision-language models (VLMs)
 
 **Machine Learning**
 - Scikit-learn
@@ -50,6 +51,8 @@ professional portfolio.
 **Additional Technologies**
 - YOLO11
 - SAM 2
+- PyTorch and Hugging Face Transformers
+- SmolVLM-500M-Instruct
 - NumPy
 - Matplotlib
 
@@ -78,7 +81,7 @@ professional portfolio.
 | L04 | [Chihuahua vs. Muffin — Fully Connected Network](Labs/L04/) | Neural networks, preprocessing, model evaluation |
 | L05 | [Chihuahua vs. Muffin — CNN](Labs/L05/) | Convolutional networks, augmentation, learning rate experiments |
 | L06 | [Object Detection & Segmentation](Labs/L06/) | YOLO11, SAM 2, YOLO-World, custom fine-tuning |
-| L08 | Vision Transformers and VLMs | Completed artifact not included in this repository yet |
+| L08 | [Vision Transformers and VLMs](Labs/L08/) | Image patching, visual question answering, alt text, chart reading, hallucination and deployment audits |
 
 Each linked lab folder contains a short overview, original lab work and saved results. L01 is a research report rather than an executed model.
 
