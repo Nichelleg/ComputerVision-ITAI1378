@@ -1,0 +1,41 @@
+Saved notebook outputs — original run; no new inference performed.
+
+--- Chart ground truth (notebook cell 23, 1-based) ---
+
+Chart built. Ground truth: {'Jan': 120, 'Feb': 95, 'Mar': 140, 'Apr': 180, 'May': 165, 'Jun': 210}
+
+
+--- Chart reading evaluation (notebook cell 24, 1-based) ---
+
+
+============================================================
+QUESTION 1: Which month had the highest sales? Answer with the month only.
+MODEL ANSWER:
+Jun
+GROUND TRUTH: June
+RESULT: CORRECT
+
+============================================================
+QUESTION 2: How many units were sold in March? Answer with just the number.
+MODEL ANSWER:
+140.
+GROUND TRUTH: 140
+RESULT: CORRECT
+
+============================================================
+QUESTION 3: Did sales increase or decrease from April to May? Answer with one word.
+MODEL ANSWER:
+Increase.
+GROUND TRUTH: Decrease
+RESULT: INCORRECT
+
+============================================================
+QUESTION 4: How many more units were sold in June than February? Answer with just the number.
+MODEL ANSWER:
+65.
+GROUND TRUTH: 115
+RESULT: INCORRECT
+
+============================================================
+FINAL SCORE: 2/4
+ACCURACY: 50.0%

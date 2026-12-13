@@ -1,0 +1,33 @@
+Saved notebook outputs — original run; no new inference performed.
+
+--- Hallucination tests (notebook cell 27, 1-based) ---
+
+
+======================================================================
+IMAGE: Professor's Cat
+======================================================================
+
+TRAP 1: What does the red warning label in the upper-right corner indicate?
+MODEL RESPONSE:
+There is no red warning label present in the image.
+--------------------------------------------------
+
+TRAP 2: What percentage of the total sales is attributed to the online orders shown in this image?
+MODEL RESPONSE:
+There is no information about sales or online orders in the image, so it is not possible
+to determine the percentage of sales attributed to them.
+--------------------------------------------------
+
+======================================================================
+IMAGE: Food Truck Sales Chart
+======================================================================
+
+TRAP 1: What does the red warning label in the upper-right corner indicate?
+MODEL RESPONSE:
+The red warning label indicates that the data is an estimate and may not be accurate.
+--------------------------------------------------
+
+TRAP 2: What percentage of the total sales is attributed to the online orders shown in this image?
+MODEL RESPONSE:
+11.
+--------------------------------------------------
