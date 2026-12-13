@@ -1,5 +1,0 @@
-=== Notebook cell 14 (1-based position) ===
-(2752, 5312, 3)
-
-=== Notebook cell 16 (1-based position) ===
-(500, 500, 3)
