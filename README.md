@@ -60,7 +60,7 @@ professional portfolio.
 
 ### PolyCycle♻️SEE — Polyester's Hidden Identity 
 
-https://github.com/Nichelleg/PolyCycleSEE
+[Dedicated PolyCycleSEE project repository](https://github.com/Nichelleg/PolyCycleSEE) · [Course project overview and saved results](MIDTERM-FINAL%20PROJECT/)
 
 #### **Midterm:** The Blueprint
 
@@ -72,13 +72,15 @@ https://github.com/Nichelleg/PolyCycleSEE
 
 | Lab | Topic | Skills & Concepts |
 |-----|-------|-------------------|
-| L01 | [Real-World Computer Vision Applications](Labs/L01/) | Automated recycling sorting, computer vision applications, social and operational impacts |
+| L01 | [Real-World Computer Vision Applications](Labs/L01/) | Automated recycling sorting, social and operational impacts |
 | L02 | [Image Processing Fundamentals](Labs/L02/) | Image transformations, filtering, histograms, CLAHE, edge detection |
-| L03 | [Classical Machine Learning for Computer Vision](Labs/L03_A_GrafNichelle_ITAI_1378%20(1).ipynb) | HOG feature extraction, SVM, Random Forest, overfitting and model evaluation |
-| L04 | [Chihuahua vs. Muffin Classification](Labs/L04_NichelleGraf_ITAI_1378.pdf) | Image classification and model evaluation |
-| L05 | [Chihuahua vs. Muffin with CNN](Labs/L05_NichelleGraf_ITAI_1378%20(1).pdf) | Convolutional neural networks and image classification |
-| L06 | [Object Detection & Segmentation](Labs/Lab_06_Detection_and_Segmentation_2026%20(1)%20(3).ipynb) | YOLO11, SAM 2, bounding boxes, segmentation masks, confidence thresholds |
-| L08 | Vision Transformers and VLMs: Talking to Your Images | Vision Transformers (ViTs) and Visual Language Models (VLMs)
+| L03 | [Classical Machine Learning for Computer Vision](Labs/L03/) | HOG, LBP, SVM, Random Forest, overfitting and validation |
+| L04 | [Chihuahua vs. Muffin — Fully Connected Network](Labs/L04/) | Neural networks, preprocessing, model evaluation |
+| L05 | [Chihuahua vs. Muffin — CNN](Labs/L05/) | Convolutional networks, augmentation, learning rate experiments |
+| L06 | [Object Detection & Segmentation](Labs/L06/) | YOLO11, SAM 2, YOLO-World, custom fine-tuning |
+| L08 | Vision Transformers and VLMs | Completed artifact not included in this repository yet |
+
+Each linked lab folder contains a short overview, original lab work and saved results. L01 is a research report rather than an executed model.
 
 ---
 
