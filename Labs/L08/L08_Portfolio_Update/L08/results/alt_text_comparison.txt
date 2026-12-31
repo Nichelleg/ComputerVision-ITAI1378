@@ -1,0 +1,41 @@
+Saved notebook outputs — original run; no new inference performed.
+
+--- Accessibility prompts (notebook cell 20, 1-based) ---
+
+
+================================================================================
+IMAGE: Professor's Cat
+================================================================================
+
+WEAK PROMPT:
+----------------------------------------
+The image depicts a domestic cat resting on a wooden surface, likely a table or shelf. The
+cat is predominantly white with patches of black on its head, back, and legs. The black
+patches are irregular in shape and cover the cat's ears, the top of its head, and parts of
+its back. The cat's eyes are green, and its fur appears soft and well-groomed.  The cat is
+resting its front paws on the edge of the wooden surface, which is slightly curved inward.
+The cat's body is slightly tilted towards the camera, giving a sense of curiosity or
+attentiveness. The wooden surface is light brown and appears to be made of a smooth
+material, possibly wood or a similar material.  The
+
+PROFESSIONAL PROMPT:
+----------------------------------------
+A black and white cat is resting its head on a wooden surface.
+
+================================================================================
+IMAGE: Henry as a Kitten
+================================================================================
+
+WEAK PROMPT:
+----------------------------------------
+The image depicts a cat lying in a grassy field. The cat is the focal point of the image
+and is positioned in the center of the frame. The cat has a dark, mottled coat with a mix
+of black, brown, and white fur. The fur appears to be short and well-groomed, suggesting
+that the cat is well-cared for. The cat's eyes are a deep, dark brown, and they are
+almond-shaped, giving it a friendly and approachable appearance.  The cat is lying on its
+side, with its head resting on its paws. Its body is slightly bent forward, and its legs
+are spread out, with the front legs slightly bent and the back legs extended. The cat's
+
+PROFESSIONAL PROMPT:
+----------------------------------------
+A cat lying in the grass.

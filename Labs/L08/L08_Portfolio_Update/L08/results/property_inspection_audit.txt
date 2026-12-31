@@ -1,0 +1,81 @@
+Saved notebook outputs — original run; no new inference performed.
+
+--- Visual condition assessments (notebook cell 36, 1-based) ---
+
+
+===========================================================================
+PROPERTY INSPECTION: Ceiling - Historical Water Staining
+===========================================================================
+
+MODEL ASSESSMENT:
+Mold.
+
+
+===========================================================================
+PROPERTY INSPECTION: Wall - Progressing Crack
+===========================================================================
+
+MODEL ASSESSMENT:
+A very narrow, dark line runs vertically from the top center of the image to the bottom
+center. There is a small, dark dot near the center of the line.
+
+
+===========================================================================
+PROPERTY INSPECTION: Window - Insulated Glass Damage
+===========================================================================
+
+MODEL ASSESSMENT:
+Urine stains on floor.
+
+
+
+--- Prompt consistency test (notebook cell 37, 1-based) ---
+
+
+===========================================================================
+CONSISTENCY TEST 1
+===========================================================================
+
+QUESTION: What visible damage or maintenance concerns are present in this photograph?
+
+MODEL RESPONSE:
+The image depicts a wall with a notable horizontal crack running vertically from the top
+to the bottom of the frame. The crack is relatively narrow, with a width of approximately
+1 inch, and it appears to be quite deep, extending from the top left corner to the bottom
+right corner of the image. The wall itself is painted in a light blue color, which gives
+the appearance of a smooth, even surface.  On the left side of the image, there is a
+small, dark green object that appears to be a piece of debris or a small object, possibly
+a piece of paper or a small piece of wood. This object is positioned near the top of the
+image, slightly to the left of the center.  To the right of
+
+
+===========================================================================
+CONSISTENCY TEST 2
+===========================================================================
+
+QUESTION: As a rental property inspector, what conditions in this image would you flag for further investigation?
+
+MODEL RESPONSE:
+The image shows a corner of a room with a light blue wall and a white ceiling. There is a
+visible break in the wall, which is a type of horizontal seam that divides the wall into
+two equal parts. This break is approximately in the middle of the image, and it is a
+narrow, vertical line that runs horizontally across the wall.   The wall appears to be
+made of plaster or stucco, as it has a textured surface with visible air bubbles and
+imperfections. The paint on the wall is a light blue color, which is a common choice for
+bathrooms and kitchens. The ceiling is white and appears to be made of plaster or stucco,
+with a smooth finish.  On the left side of the image, there
+
+
+===========================================================================
+CONSISTENCY TEST 3
+===========================================================================
+
+QUESTION: Examine this property photograph for physical defects. What problems can you identify based only on visible evidence?
+
+MODEL RESPONSE:
+A very narrow, dark, diagonal line crosses the top of a pale blue wall. The line is broken
+at the top, where a small green object is visible. The wall is smooth with tiny horizontal
+lines. There is a dark brown shelf above the wall, and a light tan door below the wall.
+
+===========================================================================
+CONSISTENCY TEST COMPLETE: 3 prompts, 1 image
