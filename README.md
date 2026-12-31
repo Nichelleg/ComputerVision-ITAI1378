@@ -1,6 +1,6 @@
 # Computer Vision for AI | ITAI 1378
 
-#### Bachelor of Applied Technology — Applied AI & Robotics  
+#### Bachelor of Applied Technology — AI & Robotics  
 #### Houston City College | Fall 2026  
 #### Professor Patricia McManus
 
@@ -19,8 +19,7 @@ My focus is on understanding not only how computer vision techniques work,
 but also how they can be applied to practical problems in business,
 operations, and real-world environments.
 
-This repository serves as both an academic record and a developing
-professional portfolio.
+This repository serves as both an academic record and a developing professional portfolio.
 
 ---
 
@@ -91,8 +90,7 @@ Each linked lab folder contains a short overview, original lab work and saved re
 
 ### Real Estate Listing Photo Enhancement
 
-Explored traditional image processing techniques to improve real estate
-listing photographs.
+Explored traditional image processing techniques to improve real estate listing photographs.
 
 Techniques included:
 - Contrast enhancement using CLAHE
