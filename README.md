@@ -1,6 +1,6 @@
 # Computer Vision for AI | ITAI 1378
 
-#### Bachelor of Applied Technology — AI & Robotics <br>
+#### Bachelor of Applied Technology — AI & Robotics 
 #### Houston City College | Fall 2026  
 #### Professor Patricia McManus
 
